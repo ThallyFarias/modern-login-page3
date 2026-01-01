@@ -1,0 +1,228 @@
+{
+  "design": {
+    "metadata": {
+      "name": "Finnger Login Interface",
+      "version": "1.0.0",
+      "type": "Authentication Screen",
+      "platform": "Web / Desktop"
+    },
+    "intent_and_philosophy": {
+      "mood": "Welcoming, Secure, Modern, Tech-Human Centric",
+      "personality": {
+        "traits": [
+          "Approachable",
+          "Reliable",
+          "Clean",
+          "Playful but Professional"
+        ],
+        "voice": "Friendly and informal ('Holla', 'special place')"
+      },
+      "avoids": [
+        "Corporate sterility",
+        "Sharp/aggressive angles",
+        "High-contrast jarring borders",
+        "Dense information packing"
+      ]
+    },
+    "visual_hierarchy": {
+      "primary_focus": [
+        "Hero Illustration (Emotional hook)",
+        "Main Headline 'Holla, Welcome Back'"
+      ],
+      "secondary_focus": [
+        "Sign In Button (Primary CTA)",
+        "Input Fields"
+      ],
+      "tertiary_focus": [
+        "Branding",
+        "Secondary Links (Forgot Password, Sign Up)"
+      ],
+      "flow": "Z-pattern: Starts at Brand (Top-Left) -> Headline -> Form -> CTA -> Illustration (Right)"
+    },
+    "layout_system": {
+      "structure": "Split-screen card layout",
+      "container": {
+        "type": "Floating Modal / Card",
+        "centering": "Vertically and horizontally centered on viewport",
+        "background": "White",
+        "elevation": "High (Soft, large diffuse shadow)",
+        "aspect_ratio": "Approx 4:3 or 3:2 landscape"
+      },
+      "grid": {
+        "columns": 2,
+        "split_ratio": "50% Content / 50% Visual",
+        "gutters": "Large internal padding"
+      },
+      "responsiveness": {
+        "desktop": "Side-by-side split",
+        "mobile": "Stack vertically (Visual on top or hidden, Form on bottom)"
+      }
+    },
+    "color_system": {
+      "palette": {
+        "primary": {
+          "main": "#7C3AED",
+          "label": "Electric Violet",
+          "usage": "Primary Buttons, Checkbox active state, Brand Icon, Illustration Background Gradient Start"
+        },
+        "secondary_accent": {
+          "main": "#FDBA74",
+          "label": "Warm Yellow/Orange",
+          "usage": "Illustration highlights (Shirt), Visual interest"
+        },
+        "neutrals": {
+          "background_page": "#E5E5E5",
+          "background_card_left": "#FFFFFF",
+          "background_card_right_gradient_start": "#9F7AEA",
+          "background_card_right_gradient_end": "#7C3AED",
+          "text_primary": "#111827",
+          "text_secondary": "#6B7280",
+          "border_light": "#E5E7EB",
+          "input_bg": "#FFFFFF"
+        },
+        "utility": {
+          "success": "#10B981",
+          "error": "#EF4444",
+          "link": "#7C3AED"
+        }
+      },
+      "gradients": {
+        "illustration_bg": "Linear gradient from Top-Left (#A78BFA) to Bottom-Right (#7C3AED)"
+      }
+    },
+    "typography_system": {
+      "font_family": "Inter, Roboto, or similar geometric sans-serif",
+      "styles": {
+        "brand": {
+          "weight": "Bold (700)",
+          "size": "14px",
+          "tracking": "Normal",
+          "color": "text_primary"
+        },
+        "h1": {
+          "weight": "Check (Heavy/Bold 700-800)",
+          "size": "32px",
+          "line_height": "1.2",
+          "color": "text_primary",
+          "usage": "Main greeting"
+        },
+        "body_intro": {
+          "weight": "Regular (400)",
+          "size": "14px",
+          "color": "text_secondary",
+          "usage": "Subtitle below H1"
+        },
+        "input_text": {
+          "weight": "Medium (500)",
+          "size": "14px",
+          "color": "text_primary"
+        },
+        "label_small": {
+          "weight": "Regular (400)",
+          "size": "12px",
+          "color": "text_secondary"
+        },
+        "button_text": {
+          "weight": "Semi-Bold (600)",
+          "size": "14px",
+          "color": "#FFFFFF",
+          "transform": "None"
+        }
+      }
+    },
+    "spacing_and_geometry": {
+      "border_radius": {
+        "card_outer": "24px",
+        "inputs": "8px",
+        "buttons": "8px",
+        "illustration_container": "24px (Matches card outer radius)"
+      },
+      "spacing_scale": {
+        "content_padding": "48px or 64px",
+        "element_gap": "24px",
+        "label_gap": "8px",
+        "section_gap": "40px"
+      },
+      "shapes": {
+        "style": "Soft, organic, rounded",
+        "motifs": "Clouds, Rounded Rectangles, Chat Bubbles"
+      }
+    },
+    "imagery_and_illustration": {
+      "style": "Flat Vector Art with subtle gradients and drop shadows",
+      "composition": "Character floating/interacting with oversized UI elements",
+      "elements": [
+        "Man character in yellow shirt",
+        "Large mobile phone device frame",
+        "Fingerprint security icon",
+        "Padlock icon",
+        "Stylized white clouds",
+        "Chat bubble with checkmark"
+      ],
+      "background_treatment": "Vibrant purple gradient filling the entire right half of the card",
+      "role": "Narrative reinforcement (Security + Ease of use)"
+    },
+    "component_specifications": {
+      "logo": {
+        "layout": "Icon + Text",
+        "icon": "Small vertical rounded rectangle (Pill shape) in Primary Purple",
+        "text": "Finnger (Bold, Dark)"
+      },
+      "form": {
+        "width": "Approx 320px - 360px",
+        "alignment": "Left aligned within the left pane"
+      },
+      "inputs": {
+        "height": "48px",
+        "background": "White",
+        "border": "1px solid #E5E7EB",
+        "placeholder_color": "#9CA3AF",
+        "text_color": "#1F2937",
+        "state_focus": "Border color Primary Purple, slight ring"
+      },
+      "buttons": {
+        "primary": {
+          "background": "Primary Purple (#7C3AED)",
+          "text_color": "White",
+          "height": "44px",
+          "width": "Approx 120px (Not full width)",
+          "hover": "Slight brightness increase or lift",
+          "shadow": "Subtle purple tinted shadow"
+        }
+      },
+      "checkbox": {
+        "shape": "Rounded square (4px radius)",
+        "color_active": "Primary Purple",
+        "color_inactive": "#D1D5DB"
+      },
+      "links": {
+        "forgot_password": {
+          "color": "#6B7280",
+          "size": "12px",
+          "hover": "Underline or darker gray"
+        },
+        "signup": {
+          "color": "Primary Purple",
+          "weight": "Bold"
+        }
+      }
+    },
+    "implementation_guidelines": {
+      "layout_rules": [
+        "The right illustration panel must fully bleed to the top, right, and bottom edges of the card container.",
+        "The left content panel must have generous padding to let the design breathe.",
+        "Vertical alignment of the form content should be optically centered relative to the card height."
+      ],
+      "consistency_checks": [
+        "Ensure the purple used in the button matches the primary brand color.",
+        "Input borders should be very subtle (#E5E7EB), not dark gray.",
+        "The 'Sign In' button should NOT be full width; keep it compact."
+      ],
+      "responsive_behavior": [
+        "On mobile (<768px), hide the right illustration panel or move it to a header banner.",
+        "Center the form content on mobile.",
+        "Reduce card outer radius to 16px or 0px (full screen) on very small screens."
+      ]
+    }
+  }
+}
